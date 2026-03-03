@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soluciones Integrales de Enfermería | Consultoría Sanitaria</title>
+<meta name="description" content="Asesoramiento estratégico en enfermería para empresas sanitarias. Validación de productos, consultoría clínica y optimización de procesos asistenciales.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --primary: #0A4D68;
+    --secondary: #088395;
+    --light: #F4F9F9;
+    --accent: #05BFDB;
+    --dark: #1A1A1A;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: var(--light);
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+header {
+    background: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    z-index: 1000;
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: var(--primary);
+}
+
+nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: var(--dark);
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: var(--secondary);
+}
+
+.hero {
+    background: linear-gradient(rgba(10,77,104,0.85), rgba(10,77,104,0.85)),
+    url('https://images.unsplash.com/photo-1580281658629-3c5f1a6d35d5') center/cover no-repeat;
+    color: white;
+    padding: 160px 8% 100px 8%;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: var(--accent);
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: var(--secondary);
+}
+
+section {
+    padding: 80px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 2rem;
+    color: var(--primary);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: var(--secondary);
+}
+
+.about {
+    background: white;
+}
+
+.contact {
+    background: var(--primary);
+    color: white;
+}
+
+.contact form {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact input, 
+.contact textarea {
+    padding: 12px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 5px;
+}
+
+.contact button {
+    padding: 12px;
+    border: none;
+    background: var(--accent);
+    color: white;
+    font-weight: 600;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+footer {
+    background: #062F3C;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width:768px){
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Soluciones de Enfermería</div>
+    <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Impulsamos la excelencia en productos y servicios sanitarios</h1>
+    <p>Asesoramiento clínico especializado para empresas del sector salud que buscan mejorar, validar y optimizar sus productos.</p>
+    <a href="#contacto" class="btn">Solicitar Consultoría</a>
+</section>
+
+<section id="servicios">
+    <h2 class="section-title">Nuestros Servicios</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Consultoría Clínica</h3>
+            <p>Análisis estratégico de productos sanitarios desde la perspectiva enfermera para mejorar su funcionalidad y adaptación al entorno real.</p>
+        </div>
+        <div class="card">
+            <h3>Validación de Productos</h3>
+            <p>Evaluación de dispositivos médicos, material sanitario y tecnología asistencial con informes técnicos profesionales.</p>
+        </div>
+        <div class="card">
+            <h3>Formación Técnica</h3>
+            <p>Capacitación para equipos comerciales y técnicos basada en evidencia científica y experiencia clínica real.</p>
+        </div>
+        <div class="card">
+            <h3>Optimización de Procesos</h3>
+            <p>Mejora de protocolos asistenciales para aumentar eficiencia, seguridad y calidad en centros sanitarios.</p>
+        </div>
+    </div>
+</section>
+
+<section id="nosotros" class="about">
+    <h2 class="section-title">Sobre Nosotros</h2>
+    <p style="max-width:800px;margin:auto;text-align:center;">
+        Somos profesionales de enfermería especializados en consultoría estratégica sanitaria. 
+        Actuamos como puente entre la práctica clínica real y el desarrollo empresarial, 
+        aportando rigor científico, experiencia asistencial y visión estratégica.
+    </p>
+</section>
+
+<section id="contacto" class="contact">
+    <h2 class="section-title" style="color:white;">Contacto</h2>
+    <form>
+        <input type="text" placeholder="Nombre" required>
+        <input type="text" placeholder="Empresa" required>
+        <input type="email" placeholder="Email" required>
+        <textarea rows="5" placeholder="Mensaje" required></textarea>
+        <button type="submit">Enviar Mensaje</button>
+    </form>
+</section>
+
+<footer>
+    © 2026 Soluciones Integrales de Enfermería | Todos los derechos reservados
+</footer>
+
+</body>
+</html>
